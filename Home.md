@@ -8,3 +8,6 @@ Welcome to the fzf-gitdiff.vim wiki!
 
 `:QuickUIGitDiff`
 ![QuickUIGitDiff](https://github.com/jiangyinzuo/open-gitdiff.vim/assets/40995042/7fbfade2-ae15-44ba-81dc-28900bd83a29)
+
+`:OpenDiffTop`, then `:diffthis`
+![OpenDiffTop](https://github.com/jiangyinzuo/open-gitdiff.vim/assets/40995042/24a89d9f-d1ce-4f5b-9e3a-b0c5b5529c53)
